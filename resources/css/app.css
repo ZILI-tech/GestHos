@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Éléments Alpine masqués tant que le script n'est pas initialisé (évite les clignotements). */
+[x-cloak] { display: none !important; }
