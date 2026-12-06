@@ -5,6 +5,14 @@ return [
     // Nom affiché de l'établissement
     'etablissement' => env('GESTHOS_ETABLISSEMENT', 'Centre Hospitalier GestHos'),
 
+    // Coordonnées affichées sur la page d'accueil publique (demande de démonstration, contact).
+    // whatsapp : indicatif + numéro, chiffres seuls (lien https://wa.me/…).
+    'contact' => [
+        'email' => env('GESTHOS_CONTACT_EMAIL', 'tchakalaz@gmail.com'),
+        'telephones' => ['(+228) 92 69 79 70', '(+228) 97 36 58 70'],
+        'whatsapp' => env('GESTHOS_CONTACT_WHATSAPP', '22892697970'),
+    ],
+
     // Devise utilisée pour la facturation
     'devise' => env('GESTHOS_DEVISE', 'FCFA'),
 
